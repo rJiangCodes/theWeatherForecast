@@ -10,3 +10,18 @@
 // TODO: Step 10 - Update #status-message with a success note (for example, the time the forecast was last updated).
 // TODO: Step 11 - Add a "change" event listener to #city-select so choosing a new city calls fetchWeather() with the selected city value.
 // TODO: Step 12 - Call fetchWeather() once when the page loads so live data replaces the placeholder values for the default selected city.
+
+console.log("Testing message");
+
+// Function that stores the URL for the weather API request in a string
+async function getWeather() {
+    const url = 'https://api.open-meteo.com/v1/forecast?latitude=40.7282&longitude=-73.7949&current=temperature_2m,relative_humidity_2m,wind_speed_10m,weather_code&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=auto';
+
+    // Fetch the weather data from the API 
+    const response = await fetch(url);
+    // Converts the response to JSON format (JavaScript Object Notation)
+    const data = await response.json();
+    console.log(data);
+}
+
+getWeather();
