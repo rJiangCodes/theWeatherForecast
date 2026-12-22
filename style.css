@@ -1,0 +1,160 @@
+/* Reset default spacing and make sizing predictable */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page background and base font styling */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #1e293b;
+  background: linear-gradient(160deg, #dbeafe 0%, #eff6ff 50%, #f8fafc 100%);
+}
+
+/* Centered app wrapper */
+.app {
+  width: 100%;
+  max-width: 420px;
+}
+
+/* Header section */
+.app-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+/* City dropdown section */
+.selector-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.selector-section label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+#city-select {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  color: #0f172a;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#city-select:hover {
+  border-color: #94a3b8;
+}
+
+#city-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Weather card container */
+.weather-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.city-name {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 16px;
+}
+
+/* Main temperature and condition display */
+.weather-main {
+  margin-bottom: 24px;
+}
+
+.temperature {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #2563eb;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.condition {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #475569;
+}
+
+/* Bottom row for wind and humidity */
+.weather-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 18px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.detail-item {
+  flex: 1;
+  background-color: #f8fafc;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 0.95rem;
+}
+
+.detail-label {
+  color: #64748b;
+  margin-right: 4px;
+}
+
+.detail-value {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* Footer status note */
+.app-footer {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+/* Small screen adjustments */
+@media (max-width: 400px) {
+  .weather-details {
+    flex-direction: column;
+  }
+
+  .temperature {
+    font-size: 3rem;
+  }
+}

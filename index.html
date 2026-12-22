@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Page metadata and character encoding -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New York Weather Forecast</title>
+
+  <!-- Link to the external CSS stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Main container that centers the app on the page -->
+  <main class="app">
+
+    <!-- Header section: app title and short instruction -->
+    <header class="app-header">
+      <h1>New York Weather</h1>
+      <p class="subtitle">Select a city to view its current forecast</p>
+    </header>
+
+    <!-- City selector section: dropdown menu with 5 New York cities -->
+    <section class="selector-section">
+      <label for="city-select">Choose a city:</label>
+      <select id="city-select" name="city">
+        <option value="Queens">Queens</option>
+        <option value="Manhattan">Manhattan</option>
+        <option value="Buffalo">Buffalo</option>
+        <option value="Albany">Albany</option>
+        <option value="Syracuse">Syracuse</option>
+      </select>
+    </section>
+
+    <!-- Weather card section: displays placeholder forecast data -->
+    <section class="weather-card" id="weather-card">
+      <!-- Selected city name -->
+      <h2 id="city-name" class="city-name">Queens</h2>
+
+      <!-- Primary weather reading: temperature and sky condition -->
+      <div class="weather-main">
+        <p id="temperature" class="temperature">72°F</p>
+        <p id="condition" class="condition">Partly Cloudy</p>
+      </div>
+
+      <!-- Additional weather details: wind and humidity -->
+      <div class="weather-details">
+        <div class="detail-item">
+          <span class="detail-label">Wind:</span>
+          <span id="wind" class="detail-value">8 mph</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Humidity:</span>
+          <span id="humidity" class="detail-value">55%</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer section: placeholder status note for future API updates -->
+    <footer class="app-footer">
+      <p id="status-message">Showing placeholder weather data</p>
+    </footer>
+
+  </main>
+
+  <!-- Link to the external JavaScript file (loaded after the HTML elements) -->
+  <script src="script.js"></script>
+</body>
+</html>
